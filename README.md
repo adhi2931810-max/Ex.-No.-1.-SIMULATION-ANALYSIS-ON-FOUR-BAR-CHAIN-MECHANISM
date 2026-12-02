@@ -20,7 +20,34 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
+. Open the virtual lab experiment titled “Acceleration Analysis of Grashof Four Bar Mechanism.”
 
+2. Click on the Variables option on the left side of the screen.
+
+3. Enter the given link dimensions:
+- \(r_1 = 80\) mm
+- \(r_2 = 40\) mm
+- \(r_3 = 80\) mm
+- \(r_4 = 80\) mm
+4. Set the angular velocity of the input link:
+- \(\omega_2 = 1.4\) rad/s.
+5. Click on the Simulation option to view the four-bar linkage mechanism.
+
+6. Observe the position diagram of the Grashof four-bar mechanism and identify the four links (AB, BC, CD and DA).
+
+7. Observe the velocity diagram and note the velocity vectors of the links.
+
+8. Observe the acceleration diagram and study the acceleration vectors of the different links.
+
+9. Allow the mechanism to rotate and observe the change in position, velocity and acceleration diagrams.
+
+10. Use the Pause button to stop the simulation at the required position.
+
+11. Record the velocity and acceleration values displayed in the data table.
+
+12. Repeat the observation for different positions of the input link, if required.
+
+13. Compare the obtained velocity and acceleration values and study the motion of the four-bar mechanism.
 
 
 ## Output:
